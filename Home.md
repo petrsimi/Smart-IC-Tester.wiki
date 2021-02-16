@@ -16,9 +16,9 @@ Tested and verified IC:
 * 7475
 * 74145
 * 74173
-* 74393 (works, but not analyzed)
 * 74174
 * 74175
 * 74193
 * 74194
+* 74393 (works, but not analyzed)
 
