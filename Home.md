@@ -1,4 +1,5 @@
 Tested and verified IC:
+* 4027
 * 7400
 * 7402
 * 7404
